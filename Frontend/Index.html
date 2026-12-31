@@ -1,1 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>J.A.R.V.I.S. 3.0</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
 
+    <header>
+      <div class="brand">J.A.R.V.I.S.</div>
+      <div id="clock">00:00:00</div>
+      <div class="status">● SYSTEM ONLINE</div>
+    </header>
+
+    <main>
+
+      <section class="side">
+        <div>
+          <div class="heading">SYSTEM STATUS</div>
+          <div class="info">
+            CORE <b>ACTIVE</b><br>
+            NEURAL LINK <b>READY</b><br>
+            NETWORK <b>ONLINE</b><br>
+            SECURITY <b>STABLE</b>
+          </div>
+        </div>
+        <div>
+          <div class="heading">INTERFACE</div>
+          <div class="info">
+            MODE <b>DESKTOP</b><br>
+            VERSION <b>3.0</b><br>
+            ENGINE <b>GEMINI</b>
+          </div>
+        </div>
+      </section>
+
+      <section class="center">
+        <div class="orb-stage">
+          <div class="ring"></div>
+          <div class="ring two"></div>
+          <div class="orb" id="orb"></div>
+        </div>
+
+        <div class="label">J.A.R.V.I.S.</div>
+        <div class="subtitle" id="state">ARTIFICIAL INTELLIGENCE</div>
+
+        <div class="wave">
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </div>
+
+        <div id="reply">Touch the orb or enter a command.</div>
+      </section>
+
+      <section class="side">
+        <div>
+          <div class="heading">CORE ANALYTICS</div>
+          <div class="info">
+            PROCESSOR <b>READY</b><br>
+            AI RESPONSE <b>ACTIVE</b><br>
+            VOICE ENGINE <b id="voiceStatus">STANDBY</b><br>
+            API <b id="apiStatus">WAITING</b>
+          </div>
+        </div>
+        <div>
+          <div class="heading">COMMAND CENTER</div>
+          <div class="info">
+            LISTENING <b id="listen">OFF</b><br>
+            SPEECH <b>EN-IN</b><br>
+            STATUS <b id="systemStatus">OPERATIONAL</b>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="footer-label">COMMAND INPUT</div>
+      <div class="command">
+        <input id="message" placeholder="Talk to JARVIS...">
+        <button onclick="voice()">🎙</button>
+        <button onclick="send()">➤</button>
+      </div>
+      <div class="footer-label">JARVIS 3.0</div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
